@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Jannat Fashion</string>
+    <string name="retry">Retry</string>
+    <string name="download_started">Downloading file...</string>
+    <string name="error_title">Page failed to load</string>
+    <string name="error_message_default">The website could not be opened in Android WebView. Check the domain, SSL certificate, and network connectivity.</string>
+    <string name="error_http_title">Server error (%1$d)</string>
+    <string name="error_http_message">The server responded, but the requested page was not available.</string>
+    <string name="error_ssl_title">Secure connection failed</string>
+    <string name="error_ssl_message">The SSL certificate for this website is not trusted by Android WebView. Fix the certificate on the server or enable insecure SSL only for internal testing.</string>
+</resources>

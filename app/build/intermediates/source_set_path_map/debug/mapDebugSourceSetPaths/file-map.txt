@@ -1,0 +1,39 @@
+com.jannatfashion.app-lifecycle-runtime-ktx-2.6.2-0 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\00e386ec2282193637f25fc93ba90452\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.jannatfashion.app-coordinatorlayout-1.1.0-1 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\02b5d547ecf7264f674dac8ddc652c83\transformed\coordinatorlayout-1.1.0\res
+com.jannatfashion.app-fragment-1.5.4-2 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\034023db71f0703a181bd2583b35c82d\transformed\fragment-1.5.4\res
+com.jannatfashion.app-drawerlayout-1.1.1-3 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\083f36502e0bdb7179cbbc9f09b65284\transformed\drawerlayout-1.1.1\res
+com.jannatfashion.app-core-1.13.1-4 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\1bfb95f0db18200d1b2418c3620c7f70\transformed\core-1.13.1\res
+com.jannatfashion.app-constraintlayout-2.0.1-5 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\2172d45a5bbcbe7edd2da0ef9175e08e\transformed\constraintlayout-2.0.1\res
+com.jannatfashion.app-lifecycle-viewmodel-ktx-2.6.2-6 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\2cc2625c2f21d3f5b97aa4eef6d332d6\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.jannatfashion.app-lifecycle-runtime-2.6.2-7 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\2d97c0bf2794ffd5eac0e543caeb1186\transformed\lifecycle-runtime-2.6.2\res
+com.jannatfashion.app-webkit-1.11.0-8 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\3f6fd2db17bef04928a8f6450d1ea240\transformed\webkit-1.11.0\res
+com.jannatfashion.app-transition-1.5.0-9 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\4030b417de45cd542932a3047d941a23\transformed\transition-1.5.0\res
+com.jannatfashion.app-core-runtime-2.2.0-10 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\4eb742bd8839a13e8b65814816c58ddb\transformed\core-runtime-2.2.0\res
+com.jannatfashion.app-lifecycle-livedata-core-2.6.2-11 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\5f0f6a33f17422d8b22e19a8170eb2a5\transformed\lifecycle-livedata-core-2.6.2\res
+com.jannatfashion.app-savedstate-ktx-1.2.1-12 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\63f536c31a1ec1fefce81ca716e1b184\transformed\savedstate-ktx-1.2.1\res
+com.jannatfashion.app-annotation-experimental-1.4.0-13 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\65abedc4083ea84bc0b7ad98025bc85d\transformed\annotation-experimental-1.4.0\res
+com.jannatfashion.app-core-ktx-1.13.1-14 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\6f27111d5e8c0c90019fdf70e79bcde6\transformed\core-ktx-1.13.1\res
+com.jannatfashion.app-emoji2-views-helper-1.3.0-15 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\70a44645945a01f7b63572c369cb91b8\transformed\emoji2-views-helper-1.3.0\res
+com.jannatfashion.app-recyclerview-1.1.0-16 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\76069a49ef524674c6916d6fdc6f6821\transformed\recyclerview-1.1.0\res
+com.jannatfashion.app-viewpager2-1.0.0-17 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\8c305145e1dc290c78e86b4b8b7189a6\transformed\viewpager2-1.0.0\res
+com.jannatfashion.app-lifecycle-process-2.6.2-18 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\920ab1b4613e79c0be3a704dfd5810e0\transformed\lifecycle-process-2.6.2\res
+com.jannatfashion.app-startup-runtime-1.1.1-19 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\95daac6b5b844abe2b46795841c354f2\transformed\startup-runtime-1.1.1\res
+com.jannatfashion.app-profileinstaller-1.3.1-20 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\97f9568009848d6536fc6a961925bf86\transformed\profileinstaller-1.3.1\res
+com.jannatfashion.app-lifecycle-livedata-2.6.2-21 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\9e8aa6c71f99c61ee9d431b51f4895ff\transformed\lifecycle-livedata-2.6.2\res
+com.jannatfashion.app-activity-ktx-1.9.0-22 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\a82b8537d1c996e09e160699cfc0336b\transformed\activity-ktx-1.9.0\res
+com.jannatfashion.app-appcompat-resources-1.7.0-23 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\ad76eb5674e03d7f5c3e2be8f974c148\transformed\appcompat-resources-1.7.0\res
+com.jannatfashion.app-material-1.12.0-24 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\b5c1820d57b9cef25ae43c259a95a94f\transformed\material-1.12.0\res
+com.jannatfashion.app-swiperefreshlayout-1.1.0-25 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\be55a7d3ceef2367f31b61ae7cf39c36\transformed\swiperefreshlayout-1.1.0\res
+com.jannatfashion.app-lifecycle-viewmodel-savedstate-2.6.2-26 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\c41a957a68bd27971661964ce5b02417\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.jannatfashion.app-savedstate-1.2.1-27 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\d56d3572ce2a6572b5091ef3ad37de27\transformed\savedstate-1.2.1\res
+com.jannatfashion.app-lifecycle-viewmodel-2.6.2-28 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\d7629589a71f2cb68746c70fea782436\transformed\lifecycle-viewmodel-2.6.2\res
+com.jannatfashion.app-emoji2-1.3.0-29 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\dcbaaf2d0358c9c1d804ada0de290a70\transformed\emoji2-1.3.0\res
+com.jannatfashion.app-cardview-1.0.0-30 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\eda4e971e151ab9d1632954b7f08ece2\transformed\cardview-1.0.0\res
+com.jannatfashion.app-appcompat-1.7.0-31 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\fb88f581d26d53fe5da6c004a42c9a02\transformed\appcompat-1.7.0\res
+com.jannatfashion.app-activity-1.9.0-32 C:\Users\zamma\AppData\Local\CodexAndroid\gradle-home\caches\transforms-4\fcc51a783986c2996c9bea046a3de35c\transformed\activity-1.9.0\res
+com.jannatfashion.app-resValues-33 G:\Web Projects (Custom)\Fashionary\android\app\build\generated\res\resValues\debug
+com.jannatfashion.app-packageDebugResources-34 G:\Web Projects (Custom)\Fashionary\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.jannatfashion.app-packageDebugResources-35 G:\Web Projects (Custom)\Fashionary\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.jannatfashion.app-debug-36 G:\Web Projects (Custom)\Fashionary\android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.jannatfashion.app-debug-37 G:\Web Projects (Custom)\Fashionary\android\app\src\debug\res
+com.jannatfashion.app-main-38 G:\Web Projects (Custom)\Fashionary\android\app\src\main\res

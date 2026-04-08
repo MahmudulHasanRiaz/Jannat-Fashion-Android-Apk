@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color brand
+color launcher_background
+color surface
+color text_primary
+color text_secondary
+drawable app_logo
+drawable ic_launcher_foreground
+id error_container
+id error_message
+id error_title
+id progress_bar
+id retry_button
+id swipe_refresh
+id webview
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string download_started
+string error_http_message
+string error_http_title
+string error_message_default
+string error_ssl_message
+string error_ssl_title
+string error_title
+string retry
+style Theme.JannaFashion
+xml backup_rules
+xml data_extraction_rules

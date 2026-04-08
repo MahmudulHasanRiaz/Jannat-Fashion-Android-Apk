@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/drawable_ic_launcher_foreground.png.flat",
+        "source": "com.jannatfashion.app-main-39:/drawable/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/drawable_app_logo.png.flat",
+        "source": "com.jannatfashion.app-main-39:/drawable/app_logo.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/xml_backup_rules.xml.flat",
+        "source": "com.jannatfashion.app-main-39:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/xml_data_extraction_rules.xml.flat",
+        "source": "com.jannatfashion.app-main-39:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/layout_activity_main.xml.flat",
+        "source": "com.jannatfashion.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jannatfashion.app-debug-37:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.jannatfashion.app-main-39:/mipmap-xxhdpi/ic_launcher.png"
+    }
+]
