@@ -9,9 +9,11 @@ import android.graphics.Bitmap
 import android.net.Uri
 import android.os.Bundle
 import android.os.Environment
+import android.util.TypedValue
 import android.view.View
 import android.webkit.CookieManager
 import android.webkit.DownloadListener
+import android.webkit.JavascriptInterface
 import android.webkit.PermissionRequest
 import android.webkit.SslErrorHandler
 import android.webkit.URLUtil
@@ -43,6 +45,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var retryButton: Button
 
     private var fileChooserCallback: ValueCallback<Array<Uri>>? = null
+    private var allowPullToRefresh = false
 
     private val filePicker =
         registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
@@ -77,13 +80,24 @@ class MainActivity : AppCompatActivity() {
         errorMessage = findViewById(R.id.error_message)
         retryButton = findViewById(R.id.retry_button)
 
+        swipeRefresh.setColorSchemeResources(R.color.brand)
+        swipeRefresh.setDistanceToTriggerSync(dpToPx(140))
+        swipeRefresh.setOnChildScrollUpCallback { _, _ ->
+            !canUsePullToRefresh()
+        }
         swipeRefresh.setOnRefreshListener {
-            webView.reload()
+            if (canUsePullToRefresh()) {
+                webView.reload()
+            } else {
+                swipeRefresh.isRefreshing = false
+            }
         }
         retryButton.setOnClickListener {
             hideError()
             loadHome()
         }
+
+        updatePullToRefresh(false)
     }
 
     private fun configureBackNavigation() {
@@ -121,6 +135,10 @@ class MainActivity : AppCompatActivity() {
 
         webView.isVerticalScrollBarEnabled = false
         webView.isHorizontalScrollBarEnabled = false
+        webView.addJavascriptInterface(PullToRefreshBridge(), "AndroidPullRefresh")
+        webView.setOnScrollChangeListener { _, _, _, _, _ ->
+            syncPullToRefreshState()
+        }
         webView.webChromeClient = AppChromeClient()
         webView.webViewClient = AppWebViewClient()
         webView.setDownloadListener(createDownloadListener())
@@ -130,6 +148,102 @@ class MainActivity : AppCompatActivity() {
         webView.loadUrl(BuildConfig.START_URL)
     }
 
+    private fun canUsePullToRefresh(): Boolean {
+        return allowPullToRefresh &&
+            errorContainer.visibility != View.VISIBLE &&
+            !webView.canScrollVertically(-1)
+    }
+
+    private fun updatePullToRefresh(allowed: Boolean) {
+        allowPullToRefresh = allowed
+        swipeRefresh.isEnabled = swipeRefresh.isRefreshing || canUsePullToRefresh()
+    }
+
+    private fun syncPullToRefreshState() {
+        updatePullToRefresh(allowPullToRefresh)
+    }
+
+    private fun injectPullToRefreshGuard() {
+        val script =
+            """
+            (function() {
+              if (window.__androidPullRefreshGuardInstalled) {
+                if (window.AndroidPullRefresh && typeof window.AndroidPullRefresh.setEnabled === 'function') {
+                  const root = document.scrollingElement || document.documentElement || document.body;
+                  const atTop = !root || root.scrollTop <= 0;
+                  window.AndroidPullRefresh.setEnabled(atTop);
+                }
+                return;
+              }
+
+              window.__androidPullRefreshGuardInstalled = true;
+
+              function rootScroller() {
+                return document.scrollingElement || document.documentElement || document.body;
+              }
+
+              function isPageAtTop() {
+                const root = rootScroller();
+                return !root || root.scrollTop <= 0;
+              }
+
+              function isNestedScrollable(element) {
+                let current = element;
+                while (current && current !== document.body && current !== document.documentElement) {
+                  const style = window.getComputedStyle(current);
+                  const overflowY = style.overflowY;
+                  const canScroll = current.scrollHeight > current.clientHeight + 4;
+                  if (canScroll && (overflowY === 'auto' || overflowY === 'scroll' || overflowY === 'overlay')) {
+                    return true;
+                  }
+                  current = current.parentElement;
+                }
+                return false;
+              }
+
+              function setEnabled(enabled) {
+                if (window.AndroidPullRefresh && typeof window.AndroidPullRefresh.setEnabled === 'function') {
+                  window.AndroidPullRefresh.setEnabled(Boolean(enabled));
+                }
+              }
+
+              function syncFromTouch(event) {
+                if (!event.touches || !event.touches.length) {
+                  setEnabled(isPageAtTop());
+                  return;
+                }
+
+                const touch = event.touches[0];
+                const target = document.elementFromPoint(touch.clientX, touch.clientY);
+                setEnabled(isPageAtTop() && !isNestedScrollable(target));
+              }
+
+              document.addEventListener('touchstart', syncFromTouch, { passive: true });
+              document.addEventListener('touchend', function() {
+                setEnabled(isPageAtTop());
+              }, { passive: true });
+              document.addEventListener('touchcancel', function() {
+                setEnabled(isPageAtTop());
+              }, { passive: true });
+              window.addEventListener('scroll', function() {
+                setEnabled(isPageAtTop());
+              }, { passive: true });
+
+              setEnabled(isPageAtTop());
+            })();
+            """.trimIndent()
+
+        webView.evaluateJavascript(script, null)
+    }
+
+    private fun dpToPx(dp: Int): Int {
+        return TypedValue.applyDimension(
+            TypedValue.COMPLEX_UNIT_DIP,
+            dp.toFloat(),
+            resources.displayMetrics,
+        ).toInt()
+    }
+
     private fun showError(title: String, message: String) {
         errorTitle.text = title
         errorMessage.text = message
@@ -137,11 +251,13 @@ class MainActivity : AppCompatActivity() {
         webView.visibility = View.GONE
         swipeRefresh.isRefreshing = false
         progressBar.visibility = View.GONE
+        updatePullToRefresh(false)
     }
 
     private fun hideError() {
         errorContainer.visibility = View.GONE
         webView.visibility = View.VISIBLE
+        syncPullToRefreshState()
     }
 
     private fun createDownloadListener(): DownloadListener {
@@ -220,6 +336,15 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    private inner class PullToRefreshBridge {
+        @JavascriptInterface
+        fun setEnabled(enabled: Boolean) {
+            runOnUiThread {
+                updatePullToRefresh(enabled)
+            }
+        }
+    }
+
     private inner class AppWebViewClient : WebViewClient() {
         override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean {
             val uri = request?.url ?: return false
@@ -243,12 +368,15 @@ class MainActivity : AppCompatActivity() {
             super.onPageStarted(view, url, favicon)
             hideError()
             progressBar.visibility = View.VISIBLE
+            updatePullToRefresh(false)
         }
 
         override fun onPageFinished(view: WebView?, url: String?) {
             super.onPageFinished(view, url)
             swipeRefresh.isRefreshing = false
             progressBar.visibility = View.GONE
+            updatePullToRefresh(!webView.canScrollVertically(-1))
+            injectPullToRefreshGuard()
         }
 
         override fun onReceivedError(

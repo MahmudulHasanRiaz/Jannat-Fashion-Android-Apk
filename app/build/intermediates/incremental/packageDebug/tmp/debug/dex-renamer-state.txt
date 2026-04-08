@@ -1,4 +1,4 @@
-#Wed Apr 08 19:57:41 BDT 2026
+#Wed Apr 08 21:14:49 BDT 2026
 base.2=G\:\\Web Projects (Custom)\\Fashionary\\android\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\11\\classes.dex
 path.2=11/classes.dex
 base.1=G\:\\Web Projects (Custom)\\Fashionary\\android\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
